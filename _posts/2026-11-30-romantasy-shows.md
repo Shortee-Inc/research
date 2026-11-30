@@ -26,7 +26,7 @@ Two cautions apply. The three figures cover different periods, each measured aga
 
 The concentration is just as telling. Publishers Weekly reported that "the big driver in romance was the romantasy favorite" *Onyx Storm*, whose collector's edition sold nearly 1.7 million copies in 2025 while "the standard edition of *Onyx Storm* sold another 573,000 copies."
 
-Our arithmetic, labelled as ours: if both editions are counted inside the romance category, those two editions alone come to roughly 2.27 million units (1.7 million + 0.573 million), or about 5% of romance's almost 44 million units for the year (2.27 ÷ 44 ≈ 5.2%). Romance's whole year-over-year gain was 3.9%. A single romantasy series moving that many copies in a year when romance grew by less than 4% suggests that much of the genre's momentum sits on a small number of franchise releases, rather than spreading evenly across the shelf.
+Shortee Research's own arithmetic: if both editions are counted inside the romance category, those two editions alone come to roughly 2.27 million units (1.7 million + 0.573 million), or about 5% of romance's almost 44 million units for the year (2.27 ÷ 44 ≈ 5.2%). Romance's whole year-over-year gain was 3.9%. A single romantasy series moving that many copies in a year when romance grew by less than 4% suggests that much of the genre's momentum sits on a small number of franchise releases, rather than spreading evenly across the shelf.
 
 That matters for anyone building romantasy shows. A genre whose audience is huge but whose growth depends on a few tentpoles does not reward simply adding more of the same. It rewards being where the fans already are, between the big releases, with something worth watching right now.
 
