@@ -58,7 +58,7 @@ The catch is that the most crowded lane is also the hardest place to stand out. 
 
 ## Why Shortee is the better home for romantasy shows
 
-Shortee is built around removing that gamble. Every series on Shortee is free to watch with ads, from the first episode to the last, and new drops land every week. A viewer can start a vampire romance, decide in a few episodes whether it works, and finish it without buying coins or signing up for a weekly plan. Viewers who do not want ads can subscribe to Unlimited Ad-Free Streaming for $14.99 a month or $149.99 a year, as listed on the [App Store](https://apps.apple.com/us/app/shortee-games-series/id6757340074).
+With romance print growth down from 24% to 3.9% in 2025 and riding on a few big releases, fans need stories between them, and every Shortee series is free with ads from the first episode to the last. Shortee is built around removing that gamble. Every series on Shortee is free to watch with ads, from the first episode to the last, and new drops land every week. A viewer can start a vampire romance, decide in a few episodes whether it works, and finish it without buying coins or signing up for a weekly plan. Viewers who do not want ads can subscribe to Unlimited Ad-Free Streaming for $14.99 a month or $149.99 a year, as listed on the [App Store](https://apps.apple.com/us/app/shortee-games-series/id6757340074).
 
 The catalog already serves the romantasy appetite:
 
